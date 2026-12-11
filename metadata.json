@@ -1,0 +1,8 @@
+{
+  "name": "UJIAN CERDAS SDN 2 SOOKA",
+  "description": "Sistem Ujian Online Sekolah Dasar SDN 2 Sooka untuk konversi soal PDF, manajemen bank soal, pelaksanaan ujian siswa, dan rekap nilai otomatis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
